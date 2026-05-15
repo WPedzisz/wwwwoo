@@ -1,0 +1,115 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: #edf2f8;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* GRID CONTAINER */
+.testimonials {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  max-width: 1200px;
+}
+
+/* CARD */
+.card {
+  padding: 30px;
+  border-radius: 12px;
+
+  color: white;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* USER SECTION */
+.user {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.user img {
+  width: 40px;
+  height: 40px;
+
+  border-radius: 50%;
+}
+
+/* TEXT */
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+/* COLORS */
+.purple {
+  background: #733fc8;
+}
+
+.dark {
+  background: #48556a;
+}
+
+.navy {
+  background: #19212e;
+}
+
+.white {
+  background: white;
+  color: #333;
+}
+
+/* GRID SIZES */
+.big {
+  grid-column: span 2;
+}
+
+.big-wide {
+  grid-column: span 2;
+}
+
+.tall {
+  grid-row: span 2;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+
+  .big,
+  .big-wide,
+  .tall {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
